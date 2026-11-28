@@ -1,0 +1,10 @@
+.vs/
+.vscode/
+.cph/
+*.exe
+*.out
+a.out
+mout*.txt
+myout*.txt
+my_out*.txt
+desktop.ini
